@@ -4,6 +4,8 @@ import { Hero } from "./assets/components/Hero";
 import { Project } from "./assets/components/Project";
 import { Contact } from "./assets/components/Contact";
 import {useState,useEffect} from "react";
+import emailjs from "@emailjs/browser" 
+import { motion } from "framer-motion";
 function App(){
    const [isLoaded, setIsLoaded] = useState(false);
 
@@ -12,12 +14,12 @@ function App(){
     emailjs.init(import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
   }, []);
   return(
-    <div className="app">
+    <div className={`app ${isLoaded ? "loaded" : ""}`}>
   <Navbar/>
-
+<Hero/>
   <Project/> 
     <Contact/>
-    <Hero/>
+    
 
       <motion.footer
         className="footer"
@@ -26,7 +28,7 @@ function App(){
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p> &copy; 2025 PedroTech. All rights reserved.</p>
+        <p> &copy; 2026 Monika. All rights reserved.</p>
       </motion.footer>
   <>
  

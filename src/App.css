@@ -5,9 +5,9 @@
 }
 
 :root {
-  --primary-color: #7c3aed;
+  --primary-color: #8c76b4;
   --primary-dark: #5b21b6;
-  --secondary-color: #db2777;
+  --secondary-color: #aa577c;
   --accent-color: #f472b6;
   --text-color: #e2e8f0;
   --light-text: #94a3b8;
@@ -97,15 +97,9 @@ body {
 }
 
 /* Hero Section */
-
 .hero {
   min-height: 100vh;
-  background: linear-gradient(
-    135deg,
-    var(--gradient-start) 0%,
-    var(--gradient-end) 100%
-  );
-
+  background-color: var(--background);
   display: flex;
   align-items: center;
   padding: 0 5%;
@@ -558,4 +552,17 @@ body {
   background: var(--background);
   color: var(--text-color);
   border-top: 1px solid var(--card-border);
+}
+.profile-image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10%;
+  border: 6px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.05);
 }

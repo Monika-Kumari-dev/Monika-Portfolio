@@ -14,7 +14,7 @@ const staggerContainer = {
   },
 };
 
-export const Projects = () => {
+export const Project = () => {
   return (
     <motion.section
       id="projects"
@@ -46,18 +46,17 @@ export const Projects = () => {
         >
           <motion.div
             className="project-image"
-            style={{ backgroundImage: "url('/projects/ai-saas.png')" }}
+            style={{ backgroundImage: "url('/Projects/Weather.png')" }}
             whileHover={{ scale: 1.05, transition: { duration: 0.2 } }}
           />
-          <h3> AI SaaS Platform</h3>
+          <h3> Real-time Weather</h3>
           <p>
-            A modern SaaS platform built with Next.js and OpenAI integration,
-            featuring real-time AI-powered content generation and analytics.
+         Built a real-time Weather App using JavaScript and Weather API to display live temperature, humidity, wind speed, and weather conditions based on user-selected locations. 
           </p>
           <div className="project-tech">
-            <span>Next.js</span>
-            <span>OpenAI</span>
-            <span>TailwindCSS</span>
+            <span>Javascript</span>
+            <span>css</span>
+            <span>Html</span>
           </div>
         </motion.div>
 
@@ -69,20 +68,19 @@ export const Projects = () => {
           <motion.div
             className="project-image"
             style={{
-              backgroundImage: "url('/projects/social-media.png')",
+              backgroundImage: "url('/Projects/Cure-desk.png')",
             }}
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.2 }}
           />
-          <h3>Social Media Dashboard</h3>
+          <h3>Cure-desk</h3>
           <p>
-            A comprehensive social media management dashboard with analytics,
-            scheduling, and engagement tracking features.
+         Created Cure Desk, a healthcare management system using Python, featuring doctor appointment scheduling, symptom-based diagnosis, patient record management, and health tips to promote preventive care.
           </p>
           <div className="project-tech">
-            <span>React</span>
-            <span>Node.js</span>
-            <span>MongoDB</span>
+            <span>Python</span>
+            <span>html</span>
+            <span>css</span>
           </div>
         </motion.div>
 
@@ -94,15 +92,14 @@ export const Projects = () => {
           <motion.div
             className="project-image"
             style={{
-              backgroundImage: "url('/projects/stopwatch.png')",
+              backgroundImage: "url('/Projects/Wack-a-Mole.png')",
             }}
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.2 }}
           />
-          <h3>Productivity Timer</h3>
+          <h3>Wack Mole</h3>
           <p>
-            A sleek productivity timer application with customizable work
-            sessions, statistics tracking, and dark mode support.
+            Created a fun and interactive Whack-a-Mole game using JavaScript, incorporating random mole appearances, score calculation, and smooth user interactions for an engaging gaming experience.
           </p>
           <div className="project-tech">
             <span>React</span>
