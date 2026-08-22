@@ -6,6 +6,7 @@ import { Contact } from "./assets/components/Contact";
 import {useState,useEffect} from "react";
 import emailjs from "@emailjs/browser" 
 import { motion } from "framer-motion";
+import StarfieldBackground from "./assets/StarfieldBackground";
 function App(){
    const [isLoaded, setIsLoaded] = useState(false);
 
@@ -14,11 +15,14 @@ function App(){
     emailjs.init(import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
   }, []);
   return(
+    <>
+      <StarfieldBackground />
     <div className={`app ${isLoaded ? "loaded" : ""}`}>
-  <Navbar/>
-<Hero/>
-  <Project/> 
-    <Contact/>
+      <Navbar/>
+      <Hero/>
+      <Project/>
+      <Contact/>
+
     
 
       <motion.footer
@@ -30,10 +34,11 @@ function App(){
       >
         <p> &copy; 2026 Monika. All rights reserved.</p>
       </motion.footer>
-  <>
- 
-  </>
+  
+
+  
   </div>
+  </>
   );
 }
 export default App;
